@@ -1,0 +1,51 @@
+欢迎查看Minecraft轨道交通系统Wiki
+=线路/Lines=
+==地铁/Metro Lines==
+[[1号线]]Line 1
+
+[[2号线]]Line 2
+
+[[3号线]]Line 3
+
+[[3号线支线]]Branch Line 3
+
+[[4号线]]Line 4
+
+[[5号线]]Line 5
+
+==观光线/Sight Lines==
+[[观光1线]]Sight Line 1
+
+[[观光2线]]Sight Line 2
+
+[[观光3线]]Sight Line 3
+==城郊铁路/Urban Lines==
+[[轻铁线]]Light Rail
+
+[[实验室线]]Laboratory Line
+==通勤线/Commute Lines==
+[[机场快线]]Airport Express
+
+[[工厂线]]Factory Line
+
+[[地狱快速线]]Hell Ultra-fast Line
+=停保场=
+==三线停保场==
+[[皇后大道东停保场]]
+==双线停保场==
+[[河流源停保场]]
+[[人民广场停保场]]
+==普通停保场==
+[[高青路停保场]]
+[[开发区停保场]]
+[[宣武门停保场]]
+=地铁站/Stations=
+==换乘站/Transfer Stations==
+===五线换乘/5 Lines Transfer Available===
+[[河流源]]River Source
+===四线换乘===
+[[雪山度假村]]Snow Mountain Holiday Village
+===三线换乘===
+[[雪松]]Cidar
+===双线换乘===
+==普通站==
